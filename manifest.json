@@ -1,0 +1,9 @@
+{
+  "name": "Adjust boon rarity",
+  "version_number": "0.1.0",
+  "website_url": "StrategistLive",
+  "description": "Adjust the rarity of boons you own.",
+  "dependencies": [
+    "Hell2Modding-Hell2Modding-1.0.28"
+  ]
+}
